@@ -1,4 +1,4 @@
-# ¡Hola! I'm Oscar Colón Sanabria 👋
+# ¡Hola! I'm Oscar 👋
 
 **Operation Automation Specialist · Milwaukee, Wisconsin · He/Him**
 
